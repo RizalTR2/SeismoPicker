@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#F4F7FA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="10dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="SEISMO PICKING"
+            android:textColor="#102A43"
+            android:textStyle="bold"
+            android:textSize="21sp"
+            android:padding="6dp" />
+
+        <TextView
+            android:id="@+id/txtStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Muat file X, Y, dan Z untuk memulai."
+            android:textColor="#334E68"
+            android:textSize="13sp"
+            android:padding="6dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnLoadX"
+                style="?android:attr/buttonBarButtonStyle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Load X" />
+            <Button
+                android:id="@+id/btnLoadY"
+                style="?android:attr/buttonBarButtonStyle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Load Y" />
+            <Button
+                android:id="@+id/btnLoadZ"
+                style="?android:attr/buttonBarButtonStyle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Load Z" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Komponen X"
+            android:textStyle="bold"
+            android:textColor="#102A43"
+            android:paddingTop="5dp" />
+        <com.example.seismopicking.WaveformView
+            android:id="@+id/chartX"
+            android:layout_width="match_parent"
+            android:layout_height="175dp"
+            android:background="#FFFFFF" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Komponen Y"
+            android:textStyle="bold"
+            android:textColor="#102A43"
+            android:paddingTop="5dp" />
+        <com.example.seismopicking.WaveformView
+            android:id="@+id/chartY"
+            android:layout_width="match_parent"
+            android:layout_height="175dp"
+            android:background="#FFFFFF" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Komponen Z"
+            android:textStyle="bold"
+            android:textColor="#102A43"
+            android:paddingTop="5dp" />
+        <com.example.seismopicking.WaveformView
+            android:id="@+id/chartZ"
+            android:layout_width="match_parent"
+            android:layout_height="175dp"
+            android:background="#FFFFFF" />
+
+        <TextView
+            android:id="@+id/txtSelected"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Titik terpilih: -"
+            android:textColor="#102A43"
+            android:textStyle="bold"
+            android:padding="8dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+            <Button
+                android:id="@+id/btnPickP"
+                style="?android:attr/buttonBarButtonStyle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Pick P" />
+            <Button
+                android:id="@+id/btnPickS"
+                style="?android:attr/buttonBarButtonStyle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Pick S" />
+            <Button
+                android:id="@+id/btnUndo"
+                style="?android:attr/buttonBarButtonStyle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Undo" />
+            <Button
+                android:id="@+id/btnClear"
+                style="?android:attr/buttonBarButtonStyle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Clear" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnExport"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Export hasil picking ke TXT" />
+    </LinearLayout>
+</ScrollView>
